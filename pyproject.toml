@@ -1,0 +1,14 @@
+[project]
+name = "range-assignment-segment-tree-tools"
+version = "0.1.0"
+description = "A lazy segment tree that supports assigning a constant to every value in a half-open range while maintaining sum, min, and max aggregates."
+requires-python = ">=3.10"
+dependencies = []
+readme = "README.md"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
