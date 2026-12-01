@@ -38,3 +38,10 @@ The tree validates ranges eagerly. A query or assignment with `left >= right`,
 returning an identity value. This keeps the contract unambiguous: there is no
 silent empty-range result, and callers must handle invalid arguments at the call
 site.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
